@@ -4,8 +4,6 @@ initial_health = 100
 
 gold = 0
 
-
-
 print(
     "Welcome to The Lost Kingdom!",
     "\n Enter name: ", name,
